@@ -1,0 +1,8 @@
+package-as: HideCombatLog
+
+manual-changelog: CHANGELOG.md
+
+ignore:
+  - .github
+  - HideCombatLog-logo-400.png
+  - CLAUDE.md
