@@ -7,5 +7,6 @@
 ## X-Website: https://github.com/mythicautopsy/HideCombatLog
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
+## X-Curse-Project-ID: 1834538
 
 HideCombatLog.lua
