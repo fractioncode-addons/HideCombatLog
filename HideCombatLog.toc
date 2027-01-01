@@ -4,7 +4,7 @@
 ## Author: mythicautopsy - The Monsoon Brigade @ Alliance PVE
 ## Version: 1.1.1
 ## SavedVariables: HideCombatLogDB
-## X-Website: https://github.com/mythicautopsy/HideCombatLog
+## X-Website: https://github.com/fractioncode-addons/HideCombatLog
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
 ## X-Curse-Project-ID: 1834538
